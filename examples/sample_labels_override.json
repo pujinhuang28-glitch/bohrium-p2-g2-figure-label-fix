@@ -1,0 +1,15 @@
+{
+  "_example": "示例：当 case.json 没给出标签或 task.md 只有文字描述时，可用此结构补录，然后运行 prepare --labels-file。不属于任何正式案例。",
+  "languages": ["zh"],
+  "labels": [
+    {
+      "id": "L1",
+      "original": "Yeild (%)",
+      "zh": "产率 (%)",
+      "position": "y-axis title",
+      "basis": "示例：task.md 第 3 行指出拼写错误 Yeild → Yield，并给出中文“产率”",
+      "bbox": [20, 160, 36, 180],
+      "max_chars": 12
+    }
+  ]
+}

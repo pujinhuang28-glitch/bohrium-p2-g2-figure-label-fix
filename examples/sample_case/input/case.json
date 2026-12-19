@@ -1,0 +1,34 @@
+{
+  "case_id": "example-label-fix",
+  "task": "Example only: correct two labels and produce a Chinese/English bilingual figure.",
+  "language": "bilingual",
+  "labels": [
+    {
+      "id": "L1",
+      "original": "Temprature (°C)",
+      "zh": "温度 (°C)",
+      "en": "Temperature (°C)",
+      "position": "y-axis title, left side, vertical center",
+      "basis": "示例：拼写错误 Temprature → Temperature"
+    },
+    {
+      "id": "L2",
+      "original": "CO2 conversion (%)",
+      "zh": "CO₂ 转化率 (%)",
+      "en": "CO₂ conversion (%)",
+      "position": "legend, upper right inside the plot",
+      "basis": "示例：化学式下标 CO2 → CO₂"
+    }
+  ],
+  "font": {
+    "family": "Arial",
+    "size": 14
+  },
+  "output_contract": {
+    "updated_images": {"type": "array"},
+    "label_check": {"type": "string"},
+    "changes_path": {"type": "string"},
+    "status": {"type": "string"},
+    "uncertainty": {"type": "array"}
+  }
+}
